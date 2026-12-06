@@ -2,6 +2,13 @@
   "projectId": "archsync",
   "versions": [
     {
+      "version": 7,
+      "contentHash": "bc8074d174f16cab",
+      "generatedAt": "2026-12-06T12:10:56.774Z",
+      "sourceCommitSha": "cc67806600b00c058449bce7edd6d77ba551c720",
+      "file": "v7.json"
+    },
+    {
       "version": 6,
       "contentHash": "0e6e2be231bda7ef",
       "generatedAt": "2026-11-29T12:10:31.040Z",
