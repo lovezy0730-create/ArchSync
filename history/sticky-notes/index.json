@@ -2,6 +2,13 @@
   "projectId": "sticky-notes",
   "versions": [
     {
+      "version": 8,
+      "contentHash": "cecf9eacc669ec6b",
+      "generatedAt": "2026-12-13T17:59:25.704Z",
+      "sourceCommitSha": "cc67806600b00c058449bce7edd6d77ba551c720",
+      "file": "v8.json"
+    },
+    {
       "version": 7,
       "contentHash": "29382289b09d312b",
       "generatedAt": "2026-12-06T12:10:56.774Z",
